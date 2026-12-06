@@ -50,3 +50,16 @@
  .header-title{font-size:17px;letter-spacing:-.4px}
  .site-header{gap:0 16px}
 }
+
+.education-school,.experience-plans{border-top:1px solid #b7b7b3;margin-top:20px;padding-top:18px}
+.education-school h4,.experience-plans h4{margin:0 0 8px;font-size:15px}
+.education-school p,.experience-plans p{margin:0}
+
+.arrow-icon{--arrow-angle:-45deg;position:relative;display:inline-block;width:1em;height:1em;vertical-align:-.13em;flex:none}
+.arrow-icon::before,.arrow-icon::after{content:"";position:absolute;display:block}
+.arrow-icon::before{top:50%;left:14%;width:72%;height:0;border-top:.1em solid currentColor;transform:translateY(-50%) rotate(var(--arrow-angle))}
+.arrow-icon::after{width:.38em;height:.38em;border-top:.1em solid currentColor;border-right:.1em solid currentColor;top:14%;right:14%}
+.arrow-up{transform:rotate(-45deg)}
+.arrow-down-right{transform:rotate(90deg)}
+.arrow-down-left{transform:rotate(180deg)}
+.message-art>.arrow-icon{display:block}

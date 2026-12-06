@@ -42,3 +42,30 @@ test('filtered rows fill the board and title stays in the header',async({page})=
   await page.screenshot({path:`test-results/layout-${category}.png`});
  }
 });
+
+test('school, plans and Kazakh name are localized', async ({ page }) => {
+ for (const [language, school, plans] of [
+  ['English', 'Mahatma Gandhi Specialized School No. 92', 'Nazarbayev University'],
+  ['Русский', 'школу № 92 имени Махатмы Ганди', 'Назарбаев Университет'],
+  ['Қазақша', 'Махатма Ганди атындағы № 92', 'Назарбаев Университетінде'],
+ ]) {
+  await page.getByRole('button', { name: language, exact: true }).click();
+  await expect(page.locator('.education-school')).toContainText(school);
+  await expect(page.locator('.experience-plans')).toContainText(plans);
+ }
+ await expect(page).toHaveTitle(/Әбіш Нұрәлім/);
+ await expect(page.locator('.hero-name')).toHaveText('Әбіш Нұрәлім');
+});
+
+test('CSS arrow and native cursor on the music badge', async ({ page }) => {
+ const heroArrow = page.locator('.hero .button .arrow-icon');
+ await expect(heroArrow).toBeVisible();
+ await expect(heroArrow).toHaveText('');
+ await expect(heroArrow).toHaveCSS('transform', 'matrix(0, 1, -1, 0, 0, 0)');
+ await page.locator('.hero .button').hover();
+ await expect(page.locator('html')).toHaveClass(/custom-cursor/);
+ await page.getByRole('button', { name: 'Music', exact: true }).click();
+ await page.locator('.photo-tag').hover();
+ await expect(page.locator('html')).not.toHaveClass(/custom-cursor/);
+ await expect(page.locator('.photo-tag .arrow-icon')).toBeVisible();
+});

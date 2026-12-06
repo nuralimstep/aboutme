@@ -41,10 +41,10 @@ flowchart TD
 4. Native dialog: browser-managed focus trap and Escape handling rather than custom overlay keyboard logic.
 
 ## Content inventory and privacy
-Identity, KBTU, origin, music and social links: provided directly by owner in this conversation. Public.
+Identity, KBTU, school history, study and career plans, origin, music and social links: provided directly by owner in this conversation. Public.
 Project descriptions, technologies, Verigram internship, degree dates: owner's CV_AbishNuralim.pdf. Public excerpts only.
 Phone and personal email from CV: omitted. Entire original CV: omitted from public assets.
-background.PNG and withguitar.JPG: supplied by owner for this use; photographer and other-person permissions are not yet confirmed. Do not claim a license has been verified.
+background.PNG and withguitar.JPG: supplied by owner for this use; the owner confirmed that he is the guitarist and authorized public use. Photographer and any other recognizable person’s permission were not separately documented.
 Design reference: VoltAgent awesome-design-md Pinterest analysis, MIT collection snapshot fcc7028. Original reference license retained in docs/REFERENCE-LICENSE.
 No third-party photos, font downloads or icon libraries. Decorative project visuals are CSS shapes, not screenshots of actual apps.
 

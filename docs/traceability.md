@@ -1,5 +1,5 @@
 # Acceptance traceability
-Test implementation: tests/portfolio.spec.ts. Results are recorded separately after execution; this table is not a claim of success.
+Test implementation: tests/portfolio.spec.ts. The December 6 local Chromium run passed all 17 checks.
 
 | Criterion | Requirement | Browser test |
 |---|---|---|
@@ -14,4 +14,6 @@ Test implementation: tests/portfolio.spec.ts. Results are recorded separately af
 | Navigation | FR-07 | all filters recover and section links work |
 | Assets/runtime | NFR-06 | images load and no runtime errors |
 
-Public hosting tests and human testing remain pending.
+Additional passed checks cover all-category layout, the new biography strings, CSS arrows and native pointer fallback over the Music label.
+
+The owner supplied MacBook and iPhone screenshots of the original defects. An independent tester and the final InfinityFree deployment are unverified.

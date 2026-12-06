@@ -2,7 +2,7 @@
 Audience: peers, collaborators, potential employers and course assessors. Goal: discover Nuralim's engineering and music experience and contact him. Scope: original, static React portfolio in EN/RU/KK. No backend, authentication, analytics or invented credentials. Public content comes from the user's message and CV; private CV phone/email are excluded.
 
 ## Functional requirements
-FR-01 Show identity, KBTU education and Almaty origin.
+FR-01 Show identity, KBTU education, school history and Almaty origin.
 FR-02 Present three projects from the CV with accurate descriptions.
 FR-03 Present music achievements and supplied guitar photograph.
 FR-04 Switch all essential content and metadata between EN/RU/KK.
@@ -11,6 +11,8 @@ FR-06 Link to the supplied Telegram and Instagram profiles.
 FR-07 Provide section navigation and keyboard-accessible controls.
 FR-08 Show project details without leaving the portfolio.
 FR-09 Publish a privacy statement and preserve language preference when storage is available.
+
+FR-10 Present the owner’s future study and career plans.
 
 ## Non-functional requirements
 NFR-01 Responsive from 320px to desktop; no horizontal overflow.
@@ -36,4 +38,4 @@ US-08 As a motion-sensitive visitor I want reduced movement. AC-08 Given reduced
 P0 iteration 1: localized content, semantic sections, project cards, filters, contact, static build.
 P1 iteration 2: repeatable scroll reveals, inversion cursor, dialogs, responsive refinement, browser checks and corrections.
 Teacher checkpoints: requirements, design, prototype, quality and launch remain pending; no approvals have been received.
-Missing owner input: previous school, completed subjects, future plans, permission/ownership confirmation for photographs. Selected project portfolio is supplied in place of a course list for now. Publication and human testing remain pending.
+The owner supplied school history and plans, corrected the Kazakh name and approved publication of the supplied photographs. The site presents selected projects as the learning portfolio. The owner supplied MacBook and iPhone screenshots. Independent tester identity and InfinityFree release verification remain unconfirmed.

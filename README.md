@@ -23,5 +23,5 @@ Push this project to your repository, then select GitHub Actions as the Pages so
 ## InfinityFree
 The coursework explicitly requires InfinityFree, even if GitHub Pages is used for preview. Upload the contents of `dist/` to the hosting document root and enable HTTPS. No Node server is required. Confirm the hosting requirement with your teacher before substituting GitHub Pages.
 
-## Remaining owner input
-Previous school, future plans, optional completed subjects (selected project portfolio is already present), photo ownership/permission confirmation, Kazakh translation review and another person's user test. Do not mark these complete without actual evidence. No private phone/email or downloadable CV is published.
+## Release status
+School history, future plans, correct Kazakh spelling and owner photo approval have been supplied. The two owner-reported visual defects were addressed and checked locally. An independent user test and the final InfinityFree deployment remain unverified.

@@ -9,3 +9,8 @@ Environment issues resolved: initial sandbox blocked dev server, and default Pla
 Review correction: native dialogs use the browser top layer, above the custom blend cursor. Restore the system cursor inside dialogs to avoid an invisible pointer.
 
 Remaining: actual public HTTPS checks, other browser engines, human testing, photo permission and language validation by owner. No teacher approvals or deployment success claimed.
+
+## Release update — 2026-12-06
+The final local TypeScript/Vite build passed. Playwright Chromium passed all 17 checks, including Kazakh name spelling, school and career plans across all locales, CSS arrows, and the Music badge native cursor fallback. Updated desktop/mobile screenshots were captured. Two physical-device defect reports were supplied by the owner: an inverted cursor rectangle across the Music badge on MacBook and an emoji-style arrow on iPhone. The fixes were verified in local Chromium. A physical Safari retest and separate tester feedback remain unconfirmed.
+
+The GitHub Pages baseline returned HTTP 200. The updated source is archived separately from the tracked GitHub commit d3a4738. InfinityFree host nuralim.gt.tc was identified by the owner. Its latest deployment could not be confirmed without an authenticated hosting session.

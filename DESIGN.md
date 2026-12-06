@@ -17,3 +17,6 @@ IntersectionObserver toggles subtle entry animation on entering/leaving the view
 
 ## Interaction and accessibility
 Filter buttons use aria-pressed; language buttons retain location and update content and document metadata. Project cards open native dialog elements with Escape, focus trapping and return focus. Cards themselves are not misleading clickable surfaces; the explicit project button opens details. Visible keyboard focus, skip link, semantic headings, 44px control targets except compact mobile language buttons (36px wide / 40px high). No automatic media playback. Social profiles are actual supplied URLs, not fabricated project links.
+
+## Device feedback
+Arrows are CSS shapes, so their appearance stays monochrome regardless of device emoji fonts. The Music label uses the native pointer to keep its text stable over the blended photo. Native dialogs also use the system pointer.

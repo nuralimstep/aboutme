@@ -1,0 +1,12 @@
+Software Engineering - TSIS #01 - Abish Nuralim
+
+Required InfinityFree URL: https://nuralim.gt.tc/
+Release status: the owner reported uploading the updated release on December 6, 2026 (Asia/Almaty). A separate HTTPS request from the Codex environment returned no HTTP response, so public reachability and functionality were not verified from that environment.
+Earlier working GitHub Pages demo (baseline): https://nuralimstep.github.io/aboutme/
+Repository: https://github.com/nuralimstep/aboutme
+Base commit: d3a47388c5d2ed647efb3b03c8286575fc34ec10
+Updated release: 02_Source.zip and InfinityFree_htdocs.zip (uncommitted changes relative to the base commit).
+Build date: December 6, 2026 (Asia/Almaty).
+Build archive SHA-256: da70c7661869606ba41a6bbcb6ca25660b15b46975f5d185905e9352919e4bda
+
+No login or test credentials are required. Contact uses external Telegram and Instagram links. Physical Safari retest and independent user test are unconfirmed.
